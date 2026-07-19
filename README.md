@@ -7,7 +7,7 @@ Computer Science graduate based in the Philippines 🇵🇭 who builds full-stac
 - 🚀 Currently building an [Enterprise Application Lifecycle Management (ALM) platform](https://github.com/kheymp/enterprise-alm)
 - 🧠 Currently learning advanced patterns in **.NET** and **React**
 - 💬 Ask me about full-stack web development, C#, and TypeScript
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/kheymp-lagarto-14b621310/) · your.email@example.com
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/kheymp-lagarto-14b621310/) · kheymplagarto26@gmail.com
 
 ---
 
