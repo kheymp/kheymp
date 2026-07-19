@@ -46,26 +46,19 @@ Computer Science graduate based in the Philippines 🇵🇭 who builds full-stac
 
 ---
 
-## 📌 Featured Projects
+## 📌 Featured Project
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**Enterprise ALM**](https://github.com/kheymp/enterprise-alm) | Enterprise Application Lifecycle Management platform for tracking projects, requirements, and releases end to end. | .NET · React |
-| [**UCart**](https://github.com/kheymp/UCart) | E-commerce / shopping cart application with product browsing and order handling. | .NET · React |
-| [**Car Rental Management System**](https://github.com/kheymp/Car-Rental-Management-System) | System for managing vehicle inventory, bookings, and rental transactions. | C# · .NET |
-| [**Clinic Appointment Management System**](https://github.com/kheymp/Clinic-Appointment-Management-System) | Scheduling tool for booking and managing patient appointments. | C# · .NET |
-| [**Transaction Management for Cashiers**](https://github.com/kheymp/Transaction-Management-for-Cashiers) | Point-of-sale style app for recording and managing cashier transactions. | C# · .NET |
+### [Enterprise ALM](https://github.com/kheymp/enterprise-alm)
 
-> ✏️ *Update these one-line descriptions and the Tech column to match what each project actually does — recruiters read these first.*
+An Enterprise Application Lifecycle Management platform for tracking projects, requirements, and releases end to end.
+
+**Tech:** .NET · React
+
+> ✏️ *Expand this into a couple of sentences on what the platform does, who it's for, and your role — recruiters read this first.*
 
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-<a href="https://github.com/kheymp"><img height="165" src="https://github-readme-stats.vercel.app/api?username=kheymp&show_icons=true&count_private=true&title_color=0f172a&text_color=0f172a&icon_color=0f172a&bg_color=ffffff&hide_border=true" alt="Kheymp's GitHub stats" /></a>
-<a href="https://github.com/kheymp"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kheymp&exclude_repo=UCart,kheymp,Car-Rental-Management-System,Clinic-Appointment-Management-System,Transaction-Management-for-Cashiers&langs_count=6&layout=compact&title_color=0f172a&text_color=0f172a&icon_color=0f172a&bg_color=ffffff&hide_border=true&custom_title=Top%20Languages" alt="Top Languages" /></a>
-</p>
 
 <p align="center">
 <a href="https://github.com/kheymp"><img src="https://streak-stats.demolab.com/?user=kheymp&stroke=0f172a&background=ffffff&ring=0f172a&fire=0f172a&currStreakNum=0f172a&currStreakLabel=0f172a&sideNums=0f172a&sideLabels=0f172a&dates=0f172a&hide_border=true" alt="GitHub Streak" /></a>
