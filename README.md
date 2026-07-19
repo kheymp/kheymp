@@ -54,7 +54,9 @@ An Enterprise Application Lifecycle Management platform for tracking projects, r
 
 **Tech:** .NET · React
 
-> ✏️ *Expand this into a couple of sentences on what the platform does, who it's for, and your role — recruiters read this first.*
+> ✏️ *A full-stack platform for tracking organizational hardware assets and SaaS software licenses — built with .NET 8 on a Clean Architecture foundation and a React 19 + TypeScript front end.
+
+It handles the full asset lifecycle (procurement → maintenance → depreciation → retirement), SaaS license seat allocation, role-based access control, and an automatic audit trail of every change.*
 
 ---
 
