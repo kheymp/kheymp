@@ -2,7 +2,7 @@
 
 **Full-stack developer (.NET + React) seeking a junior developer role** — based in the Philippines 🇵🇭, open to remote.
 
-📫 [kheymplagarto26@gmail.com](mailto:kheymplagarto26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kheymp-lagarto-14b621310/) · [Live project demo](https://enterprise-alm-frontend.vercel.app)
+📫 [LinkedIn](https://www.linkedin.com/in/kheymp-lagarto-14b621310/) · [Live project demo](https://enterprise-alm-frontend.vercel.app)
 
 ---
 
